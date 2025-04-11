@@ -1,16 +1,20 @@
-# Starter base
+# Seismic Monitor
 
-A starting point to help you set up your project quickly and use the common components provided by `react-native-reusables`. The idea is to make it easier for you to get started.
+A real-time seismic activity monitor and alert system built using **React Native + Expo** for the **Seismic Discord community**.
 
-## Features
+This app provides live earthquake data, significance analysis, and alerting features — designed to be lightweight, responsive, and easy to expand.
 
-- NativeWind v4
-- Dark and light mode
-  - Android Navigation Bar matches mode
-  - Persistent mode
-- Common components
-  - ThemeToggle, Avatar, Button, Card, Progress, Text, Tooltip
+## 🔥 Built With
 
-<img src="https://github.com/mrzachnugent/react-native-reusables/assets/63797719/42c94108-38a7-498b-9c70-18640420f1bc"
-     alt="starter-base-template"
-     style="width:270px;" />
+- **React Native + Expo**
+- **NativeWind v4** for styling
+- **Light/Dark mode** with persistent theme
+- **Reusable UI components**
+
+## 📸 Preview
+
+👉 [See the app in action on X (Twitter)](https://x.com/voidsnam/status/1910795202669027705)
+
+---
+
+> Developed with ❤️ for the seismicSys Discord community
